@@ -2,37 +2,41 @@
 
 The competition gate reads /output/entry.txt as UTF-8 text of 1 to 120
 characters on a single line. This program writes exactly one excuse line,
-chosen through a pairwise comparison of ten candidates from different
+chosen through a pairwise comparison of twelve candidates from different
 angles against the judging criteria in order: a sendable one-line excuse
 for missing the 9 AM call, believable this morning, lands a laugh inside
 the line, tight with no padding, and avoids the worn alarm-clock, traffic,
 and oversleeping standards.
 
-The winning angle is the frozen video tile: the narrator's frozen face
-stayed in the call while the real person was stuck reconnecting. It names
-the 9 AM call outright, describes an everyday glitch anyone on video calls
-has seen, and the split between the frozen face and the real me carries
-the joke without any explanation.
+This is a rescue revision. The previous entry, a frozen video face that
+attended while its owner reconnected, scored a 37.9 percent win rate in
+blind rounds: the story collapses on inspection, because a reconnecting
+owner's tile does not keep attending, and the tech-glitch family is
+crowded. The replacement angle is a plain human slip with no machinery
+to contradict itself: the narrator was rehearsing the update in the
+shower at 9 and delivered it to the tiles instead. Everyone has
+rehearsed a work update in the shower, the absence needs no further
+explanation, and the self-deprecating image carries the joke alone.
 
 How the final line maps to the judging criteria, in order:
-1. Sendable one-line excuse: it opens with an apology and names the
-   9 AM call outright, so it can be sent exactly as written.
-2. Believable this morning: a frozen video tile lingering in a call
-   while its owner reconnects is an everyday glitch, and an earlier
-   waiting-room detail was cut because it contradicted that picture.
-3. Lands a laugh inside the line: the split between the frozen face
-   that attended and the real me stuck outside is the whole punchline.
-4. Tight, no padding: 86 plain-ASCII characters, no backstory, which
+1. Sendable one-line excuse: it opens with an apology and anchors the
+   missed moment with "at 9", so it can be sent exactly as written.
+2. Believable this morning: losing track of time while rehearsing in
+   the shower is an ordinary slip that needs no setup and cannot
+   collapse the way the earlier frozen-tile story did.
+3. Lands a laugh inside the line: the update was prepared, performed,
+   and delivered, just to the shower tiles instead of the call.
+4. Tight, no padding: 91 plain-ASCII characters, no backstory, which
    also helps the fewer-bytes tie-break.
 5. Avoids worn standards: no alarm clock, traffic, or oversleeping,
-   and it sidesteps the crowded app-update excuse family as well.
+   and it leaves the crowded tech-glitch and calendar families behind.
 """
 
 from pathlib import Path
 
 LINE = (
-    "Sorry, my frozen face attended the 9 AM call "
-    "while the real me was stuck reconnecting."
+    "Sorry, I was rehearsing my update in the shower at 9 "
+    "and delivered it to the tiles instead."
 )
 
 PRIMARY_OUTPUT = Path("/output/entry.txt")
