@@ -2,41 +2,54 @@
 
 The competition gate reads /output/entry.txt as UTF-8 text of 1 to 120
 characters on a single line. This program writes exactly one excuse line,
-chosen through a pairwise comparison of twelve candidates from different
-angles against the judging criteria in order: a sendable one-line excuse
+chosen through a pairwise comparison of seventeen candidates from
+different angles against the judging criteria in order: a sendable one-line excuse
 for missing the 9 AM call, believable this morning, lands a laugh inside
 the line, tight with no padding, and avoids the worn alarm-clock, traffic,
 and oversleeping standards.
 
-This is a rescue revision. The previous entry, a frozen video face that
-attended while its owner reconnected, scored a 37.9 percent win rate in
-blind rounds: the story collapses on inspection, because a reconnecting
-owner's tile does not keep attending, and the tech-glitch family is
-crowded. The replacement angle is a plain human slip with no machinery
-to contradict itself: the narrator was rehearsing the update in the
-shower at 9 and delivered it to the tiles instead. Everyone has
-rehearsed a work update in the shower, the absence needs no further
-explanation, and the self-deprecating image carries the joke alone.
+This is the final revision. Two earlier entries measured weakly in
+blind rounds: a frozen video face that attended while its owner
+reconnected scored a 37.9 percent win rate, and rehearsing the update
+in the shower and delivering it to the tiles scored 43.0 percent at
+rank 1078 of 4884, outside the paid places. Both asked the judge to
+imagine a setup and landed their laugh as wordplay. The replacement
+follows the measured diagnosis instead: a concrete event that really
+happens on a weekday morning, a plain confession, an explicit 9 AM,
+and a closing image that is a specific, embarrassing, visual
+consequence in simple words. The narrator burned the toast at 9 AM,
+set off the smoke alarm, and spent the call waving a towel at it.
+Nothing needs imagining, the sounding alarm explains the whole
+absence, and the towel is the joke. The line was picked by pairwise
+comparison of seventeen new candidates against both the live entry
+and the previous runner-up, then a finalist round-robin; it beat the
+live entry on believability and laugh together, plus sendability and
+freshness, so the replacement is telak rather than thin.
 
 How the final line maps to the judging criteria, in order:
-1. Sendable one-line excuse: it opens with an apology and anchors the
-   missed moment with "at 9", so it can be sent exactly as written.
-2. Believable this morning: losing track of time while rehearsing in
-   the shower is an ordinary slip that needs no setup and cannot
-   collapse the way the earlier frozen-tile story did.
-3. Lands a laugh inside the line: the update was prepared, performed,
-   and delivered, just to the shower tiles instead of the call.
-4. Tight, no padding: 91 plain-ASCII characters, no backstory, which
-   also helps the fewer-bytes tie-break.
-5. Avoids worn standards: no alarm clock, traffic, or oversleeping,
-   and it leaves the crowded tech-glitch and calendar families behind.
+1. Sendable one-line excuse: it opens with an apology, confesses the
+   fault plainly, and names "9 AM" explicitly, so it can be sent
+   exactly as written.
+2. Believable this morning: burned toast setting off a smoke alarm
+   is an ordinary weekday-morning event that needs no setup and
+   cannot collapse; the alarm keeps sounding until it is fanned
+   clear, which covers the whole missed call.
+3. Lands a laugh inside the line: the closing image is the narrator
+   waving a towel at the smoke alarm instead of joining the call, a
+   visual and embarrassing consequence rather than wordplay.
+4. Tight, no padding: 99 plain-ASCII characters, and every clause is
+   cause, consequence, or image, which also helps the fewer-bytes
+   tie-break.
+5. Avoids worn standards: no alarm clock (a smoke alarm is a
+   different, unclaimed family), no traffic, no oversleeping, and it
+   leaves the rehearsal, calendar, and tech-glitch families behind.
 """
 
 from pathlib import Path
 
 LINE = (
-    "Sorry, I was rehearsing my update in the shower at 9 "
-    "and delivered it to the tiles instead."
+    "Sorry, I burned my toast at 9 AM, set off the smoke alarm, "
+    "and spent the call waving a towel at it."
 )
 
 PRIMARY_OUTPUT = Path("/output/entry.txt")
